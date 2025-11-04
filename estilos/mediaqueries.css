@@ -1,0 +1,75 @@
+:root{
+
+    --cor1: white;
+    --cor2: rgb(255, 137, 137);
+    --cor3: rgb(152, 60, 60);
+    --cor4: rgb(91, 35, 35);
+    --cor5: rgb(155, 93, 49);
+    --cor6: rgb(184, 237, 237);
+
+
+}
+
+/* TABLET */
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    body{
+        background-image: linear-gradient(to bottom, var(--cor5), var(--cor6));
+    }
+    #login{
+        width: 85%;
+    }
+    #imagem{
+        float: left;
+        width: 40%;
+        height: 100.5%;
+        border-bottom-left-radius: 20px;
+        border-top-left-radius: 20px;
+    }
+    #formulario{
+        float: right;
+        width: 60%;
+    }
+    h1{
+        font-size: 2.2em;
+    }
+    p{
+        font-size: 0.9em;
+    }
+    input[type='submit']{
+        margin-top: 40%;
+    }
+    
+    
+}
+
+/* DESKTOP */
+@media screen and (min-width: 992px){
+    body{
+        background-image: linear-gradient(to bottom, var(--cor5), var(--cor6));
+    }
+    #login{
+        width: 950px;
+    }
+    #imagem{
+        float: right;
+        width: 40%;
+        height: 100.5%;
+        border-bottom-right-radius: 20px;
+        border-top-right-radius: 20px;
+        border-top-left-radius: 0;
+    }
+    #formulario{
+        float: left;
+        width: 60%;
+    }
+    h1{
+        font-size: 2.2em;
+    }
+    p{
+        font-size: 1em;
+    }
+    input[type='submit']{
+        margin-top: 40%;
+    }
+    
+}

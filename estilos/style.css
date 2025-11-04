@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+:root{
+
+    --cor1: white;
+    --cor2: rgb(255, 137, 137);
+    --cor3: rgb(152, 60, 60);
+    --cor4: rgb(91, 35, 35);
+    --cor5: rgb(155, 93, 49);
+    --cor6: rgb(184, 237, 237);
+
+
+}
+
+body, html{
+    background-color: var(--cor5);
+    height: 100vh;
+    width: 100vw;
+}
+main{
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+}
+
+#login{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    /* Permite mover ou rotacionar elementos */
+    /* translate -> move um elemento na horizoltal e/ou na vertical */
+    transform: translate(-50%, -50%);
+
+    background-color: var(--cor1);
+    width: 300px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 10px black;
+
+    transition: width 0.3s, height 0.3s;
+    transition-timing-function: ease-in-out;
+    
+
+}
+
+#imagem{
+    background: var(--cor3) url(../img/pexels-anna-morgan-75707674-34208159.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 20px;
+    border-top-left-radius: 20px;
+    height: 200px;
+}
+#formulario{
+    padding: 10px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 5px;
+    display: block;
+}
+p{
+    font-size: 0.7em;
+    text-align: center;
+}
+.campo{
+    background-color: var(--cor6);
+    display: block;
+    width: 95%;
+    height: 40px;
+    border-radius: 8px;
+    margin: auto; 
+    margin-top: 8px;
+    margin-bottom: 8px;
+    
+}
+.campo > i{
+    color: var(--cor2);
+    font-size: 1.2em;
+    padding: 5px;
+    width: 40px;
+}
+.campo > input{
+    background-color: whitesmoke;
+    border: none;
+    border-radius: 5px;
+    padding: 2px;
+    font-size: 1em;
+    width: calc(100% - 45px);
+    height: 40px;
+    outline: none;
+    
+    
+}
+.campo > label{
+    display: none;
+}
+input[type='submit']{
+    display: block;
+    margin: auto;
+    width: 96%;
+    margin-top: 10px;
+    background-color: var(--cor6);
+    border: none;
+    padding: 6px;
+    font-size: 1.1em;
+    border-radius: 5px;
+
+}
+input[type='submit']:hover{
+    background-color: rgb(120, 174, 174);
+    transition-duration: 0.3s;
+}
+
+
+form > a{
+    display: block;
+    text-decoration: none;
+    color: var(--cor4);
+    text-align: center;
+    font-weight: bolder;
+    margin-left: 5px;
+    
+}
